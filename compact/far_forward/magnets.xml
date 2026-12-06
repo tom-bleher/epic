@@ -5,18 +5,18 @@
   <fields>
     <comment>
       B0pF: OPERA-3D design field map (Dec 2022, 18 GeV setting) in the coil frame, placed at the yoke
-      center; the field vanishes on the electron beam. Scaled by 1.042 to the 1.56 T m lattice bend on
-      the hadron path (1.498 T m as calculated).
+      center; the field vanishes on the electron beam. Matched to the lattice: 9.75 T integrated gradient
+      and 1.56 T m bend on the hadron path.
     </comment>
     <field type="epic_FieldMapB" name="B0PF_Magnet" field_type="magnetic" coord_type="BxByBz"
-           field_map="fieldmaps/formatted_B0_field_map_23dec2022_cm_T_REDUCED_v2.txt"
-           url="https://github.com/eic/epic-data/raw/c843d348e44697c364f9c6500399defcbdc24b5e/formatted_B0_field_map_23dec2022_cm_T_REDUCED_v2.txt"
+           field_map="fieldmaps/B0pF_field_map_2022_12_23_lattice_matched_XYZ_coords_cm_T.txt"
+           url="https://github.com/eic/epic-data/raw/49723a498460b6908946965d21f447e24dac6d17/B0pF_field_map_2022_12_23_lattice_matched_XYZ_coords_cm_T.txt"
            cache="$DETECTOR_CACHE:/opt/detector"
-           scale="FieldScaleFactor*1.042">
+           scale="FieldScaleFactor">
       <dimensions>
         <X step="1.0*cm" min="-40*cm" max="5*cm" />
         <Y step="1.0*cm" min="-35*cm" max="35*cm" />
-        <Z step="10.0*cm" min="-200*cm" max="200*cm" />
+        <Z step="2.0*cm" min="-200*cm" max="200*cm" />
         <translationCoord x="B0PF_Yoke_Center_posX" y="B0PF_Yoke_Center_posY" z="B0PF_Yoke_Center_posZ" />
       </dimensions>
     </field>
