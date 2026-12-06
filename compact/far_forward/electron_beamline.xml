@@ -98,12 +98,16 @@
 
   <fields>
 
-    <!-- Q0eF quadrupole field -->
+    <comment>
+      Q0eF quadrupole field. The B0pF field map (far_forward/magnets.xml) already contains the Q0eF coil,
+      which gives an integrated gradient of -16.281 T on the electron axis, scaled by FieldScaleFactor.
+      This field only adds the difference, so the total stays at -13.0961 T/m over the Q0eF length.
+    </comment>
     <field name="Q0EF_field" type="MultipoleMagnet">
       <shape type="Tube" rmax="Q0EF_InnerRadius" dz="(Q0EF_StartZ-Q0EF_EndZ)/2."/>
       <position x="0" y="0" z="(Q0EF_StartZ+Q0EF_EndZ)/2."/>
       <coefficient/>
-      <coefficient coefficient="-13.0961*tesla/meter"/>
+      <coefficient coefficient="-13.0961*tesla/meter + 16.281*tesla/(Q0EF_StartZ-Q0EF_EndZ)*FieldScaleFactor"/>
     </field>
 
     <!-- Q1eF quadrupole field -->
