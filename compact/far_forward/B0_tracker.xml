@@ -514,10 +514,10 @@
   <readouts>
     <readout name="B0TrackerHits">
       <comment>
-        Effective 70 um cells (~20 um resolution) stand in for charge sharing in the
-        500 um AC-LGAD pixels until a dedicated digitization exists
+        500 um AC-LGAD pads. EICrecon shares the signal between them and merges the pads of a
+        particle into one hit
       </comment>
-      <segmentation type="CartesianGridXY" grid_size_x="0.070*mm" grid_size_y="0.070*mm"/>
+      <segmentation type="CartesianGridXY" grid_size_x="0.500*mm" grid_size_y="0.500*mm" offset_x="0.250*mm" offset_y="0.250*mm"/>
       <id>system:8,layer:4,module:12,sensor:2,x:32:-16,y:-16</id>
     </readout>
   </readouts>
